@@ -1,0 +1,1770 @@
+<!DOCTYPE html>
+<html lang="ru" class="dark scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио — HTML &amp; CSS Frontend Developer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'deep-black': '#050505',
+            'pure-white': '#FFFFFF',
+            'muted-gray': '#A1A1AA',
+            'light-primary': '#09090B',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#E4E4E7',
+            'light-on-primary-container': '#09090B',
+            'light-secondary': '#52525B',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#F4F4F5',
+            'light-on-secondary-container': '#18181B',
+            'light-background': '#FAFAFA',
+            'light-on-background': '#09090B',
+            'light-surface': '#FAFAFA',
+            'light-surface-container-lowest': '#FFFFFF',
+            'light-surface-container-low': '#F4F4F5',
+            'light-surface-container': '#EEEEEE',
+            'light-surface-container-high': '#E4E4E7',
+            'light-on-surface': '#09090B',
+            'light-on-surface-variant': '#52525B',
+            'light-outline': '#71717A',
+            'light-outline-variant': '#D4D4D8',
+            'dark-primary': '#FFFFFF',
+            'dark-on-primary': '#050505',
+            'dark-primary-container': '#27272A',
+            'dark-on-primary-container': '#FFFFFF',
+            'dark-secondary': '#A1A1AA',
+            'dark-on-secondary': '#050505',
+            'dark-secondary-container': '#18181B',
+            'dark-on-secondary-container': '#FAFAFA',
+            'dark-background': '#050505',
+            'dark-on-background': '#FFFFFF',
+            'dark-surface': '#050505',
+            'dark-surface-container-lowest': '#050505',
+            'dark-surface-container-low': '#0C0C0E',
+            'dark-surface-container': '#141416',
+            'dark-surface-container-high': '#1C1C1F',
+            'dark-on-surface': '#FFFFFF',
+            'dark-on-surface-variant': '#A1A1AA',
+            'dark-outline': '#71717A',
+            'dark-outline-variant': '#27272A',
+          },
+          borderRadius: {
+            'sm': '8px',
+            'DEFAULT': '12px',
+            'md': '16px',
+            'lg': '20px',
+            'xl': '24px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section-sm': '48px',
+            'section-md': '80px',
+            'section-lg': '112px',
+            'page-margin': '24px',
+          },
+          fontFamily: {
+            'display': ['"Inter"', 'sans-serif'],
+            'headline': ['"Inter"', 'sans-serif'],
+            'title': ['"Inter"', 'sans-serif'],
+            'body': ['"Inter"', 'sans-serif'],
+            'label': ['"Inter"', 'sans-serif'],
+          },
+          fontSize: {
+            'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-2px', fontWeight: '700' }],
+            'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '700' }],
+            'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1.5px', fontWeight: '700' }],
+            'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '600' }],
+            'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '600' }],
+            'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '600' }],
+            'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+          },
+          transitionDuration: {
+            'state-change': '200ms',
+            'card-tilt': '300ms',
+            'surface-enter': '500ms',
+          },
+          transitionDelay: {
+            'state-change': '0ms',
+            'card-tilt': '0ms',
+            'surface-enter': '0ms',
+          },
+          transitionTimingFunction: {
+            'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+            'card-tilt': 'cubic-bezier(0.22, 1, 0.36, 1)',
+            'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+          },
+        },
+      },
+    };
+    if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+    rel="stylesheet">
+  <style>
+    .material-symbols-outlined,
+    .material-symbols-rounded,
+    .material-symbols-sharp,
+    .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    @keyframes floatSlow {
+      0%,
+      100% {
+        transform: translateY(0px) rotate(0deg);
+      }
+
+      50% {
+        transform: translateY(-8px) rotate(1deg);
+      }
+    }
+
+    .animate-float-slow {
+      animation: floatSlow 7s ease-in-out infinite;
+    }
+
+    /* Bidirectional Scroll Reveal System (uses independent translate/scale so it composes cleanly with transform) */
+    [data-reveal] {
+      opacity: 0;
+      translate: 0 20px;
+      scale: 0.985;
+      transition:
+        opacity 520ms cubic-bezier(0.22, 1, 0.36, 1) 0ms,
+        translate 560ms cubic-bezier(0.22, 1, 0.36, 1) 0ms,
+        scale 560ms cubic-bezier(0.22, 1, 0.36, 1) 0ms;
+      will-change: opacity, translate, scale;
+    }
+
+    [data-reveal][data-reveal-dir="up"] {
+      translate: 0 -20px;
+    }
+
+    [data-reveal="left"] {
+      translate: -18px 14px;
+    }
+
+    [data-reveal="left"][data-reveal-dir="up"] {
+      translate: -18px -14px;
+    }
+
+    [data-reveal="right"] {
+      translate: 18px 14px;
+    }
+
+    [data-reveal="right"][data-reveal-dir="up"] {
+      translate: 18px -14px;
+    }
+
+    [data-reveal="scale"] {
+      translate: 0 16px;
+      scale: 0.955;
+    }
+
+    [data-reveal="scale"][data-reveal-dir="up"] {
+      translate: 0 -16px;
+      scale: 0.955;
+    }
+
+    [data-reveal].is-revealed {
+      opacity: 1;
+      translate: 0 0;
+      scale: 1;
+      transition-delay: var(--reveal-delay, 0ms);
+    }
+
+    /* Subtle bidirectional nav link underline */
+    .nav-link {
+      position: relative;
+      padding-bottom: 2px;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 1.5px;
+      border-radius: 9999px;
+      background-color: currentColor;
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-link:hover::after,
+    .nav-link:focus-visible::after {
+      transform: scaleX(1);
+    }
+
+    /* Header scroll elevation */
+    #main-nav {
+      transition: box-shadow 300ms cubic-bezier(0.22, 1, 0.36, 1), background-color 300ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    #main-nav.is-scrolled {
+      box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.35);
+    }
+
+    .tilt-card {
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+
+    /* Bidirectional modal transitions */
+    .modal-backdrop {
+      opacity: 0;
+      transition: opacity 260ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .modal-backdrop.is-open {
+      opacity: 1;
+    }
+
+    .modal-panel {
+      opacity: 0;
+      transform: translateY(16px) scale(0.96);
+      transition:
+        opacity 300ms cubic-bezier(0.16, 1, 0.3, 1),
+        transform 300ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .modal-backdrop.is-open .modal-panel {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    /* Smooth mobile drawer transition */
+    #mobile-nav-drawer {
+      opacity: 0;
+      transform: translateY(-8px) scale(0.98);
+      transition:
+        opacity 240ms cubic-bezier(0.16, 1, 0.3, 1),
+        transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    #mobile-nav-drawer.is-open {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    /* Theme icon feedback */
+    #theme-icon {
+      transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    #theme-toggle:active #theme-icon {
+      transform: rotate(90deg) scale(0.88);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-float-slow {
+        animation: none;
+      }
+
+      [data-reveal] {
+        opacity: 1 !important;
+        translate: 0 0 !important;
+        scale: 1 !important;
+        transition: none !important;
+      }
+
+      .nav-link::after,
+      .modal-backdrop,
+      .modal-panel,
+      #mobile-nav-drawer,
+      #theme-icon {
+        transition: none !important;
+      }
+
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+</head>
+
+<body
+  class="min-h-[1024px] overflow-x-clip bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased selection:bg-light-primary selection:text-light-on-primary dark:selection:bg-dark-primary dark:selection:text-dark-on-primary"
+  data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Floating Glassmorphism Navbar -->
+  <header class="fixed top-4 inset-x-0 z-50 px-gutter-md md:px-gutter-lg pointer-events-none">
+    <nav id="main-nav" aria-label="Основная навигация"
+      class="pointer-events-auto max-w-6xl mx-auto rounded-full bg-light-surface-container-lowest/80 dark:bg-dark-surface-container-low/75 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md md:px-gutter-lg py-2.5 flex items-center justify-between gap-gutter-md">
+      <a href="#hero"
+        class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary rounded-full">
+        <img
+          src="assets/logo.jpg"
+          alt="Dev.Portfolio логотип"
+          class="w-8 h-8 rounded-full object-cover object-center border border-light-outline-variant dark:border-dark-outline-variant">
+        <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface"
+          data-design-text-token="title-md">Dev.Portfolio</span>
+      </a>
+
+      <!-- Desktop Links -->
+      <ul class="hidden lg:flex items-center gap-gutter-lg">
+        <li><a href="#hero"
+            class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+            data-design-text-token="label-lg">Главная</a></li>
+        <li><a href="#about"
+            class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+            data-design-text-token="label-lg">Обо мне</a></li>
+        <li><a href="#skills"
+            class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+            data-design-text-token="label-lg">Навыки</a></li>
+        <li><a href="#projects"
+            class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+            data-design-text-token="label-lg">Проекты</a></li>
+        <li><a href="#services"
+            class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+            data-design-text-token="label-lg">Услуги</a></li>
+        <li><a href="#contact"
+            class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+            data-design-text-token="label-lg">Контакты</a></li>
+      </ul>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <!-- Direct Vapo do Vapo Phonk Pill -->
+        <a href="https://www.youtube.com/results?search_query=vapo+do+vapo+phonk" target="_blank"
+          rel="noopener noreferrer"
+          class="hidden md:inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">music_note</span>
+          <span data-design-text-token="label-sm">Vapo do Vapo Phonk</span>
+        </a>
+
+        <!-- Sponsor Button (Free Fire Promo) -->
+        <button id="open-sponsor-modal" data-component-id="button-with-icon" data-component-type="button"
+          data-component-variant="with-icon" type="button"
+          class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-sm transition-transform duration-state-change ease-state-change hover:scale-[1.03] active:scale-[0.98]">
+          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">stadia_controller</span>
+          <span data-design-text-token="label-sm">Спонсор</span>
+        </button>
+
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" data-component-id="button-icon" data-component-type="button"
+          data-component-variant="icon" type="button" aria-label="Переключить светлую или тёмную тему"
+          class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+          <span id="theme-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">light_mode</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button"
+          data-component-variant="icon" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer"
+          aria-label="Открыть меню навигации"
+          class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+          <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Dropdown -->
+    <div id="mobile-nav-drawer" hidden
+      class="pointer-events-auto lg:hidden max-w-6xl mx-auto mt-gutter-sm rounded-xl bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-low/95 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md">
+      <ul class="flex flex-col gap-gutter-xs">
+        <li><a href="#hero"
+            class="mobile-nav-link block px-gutter-md py-2.5 rounded-DEFAULT font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container"
+            data-design-text-token="label-lg">Главная</a></li>
+        <li><a href="#about"
+            class="mobile-nav-link block px-gutter-md py-2.5 rounded-DEFAULT font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container"
+            data-design-text-token="label-lg">Обо мне</a></li>
+        <li><a href="#skills"
+            class="mobile-nav-link block px-gutter-md py-2.5 rounded-DEFAULT font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container"
+            data-design-text-token="label-lg">Навыки</a></li>
+        <li><a href="#projects"
+            class="mobile-nav-link block px-gutter-md py-2.5 rounded-DEFAULT font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container"
+            data-design-text-token="label-lg">Проекты</a></li>
+        <li><a href="#services"
+            class="mobile-nav-link block px-gutter-md py-2.5 rounded-DEFAULT font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container"
+            data-design-text-token="label-lg">Услуги</a></li>
+        <li><a href="#contact"
+            class="mobile-nav-link block px-gutter-md py-2.5 rounded-DEFAULT font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container"
+            data-design-text-token="label-lg">Контакты</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main
+    class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg pt-28 md:pt-36 pb-section-md flex flex-col gap-section-md md:gap-section-lg">
+
+    <!-- HERO SECTION -->
+    <section id="hero"
+      class="grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl lg:gap-gutter-xl pt-gutter-md md:pt-gutter-lg">
+      <div data-reveal="left" class="lg:col-span-7 flex flex-col gap-gutter-lg">
+        <div
+          class="inline-flex items-center self-start gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+          <span class="material-symbols-outlined text-label-lg text-light-on-surface dark:text-dark-on-surface"
+            aria-hidden="true">deployed_code</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+            data-design-text-token="label-sm">Frontend &amp; Microsoft Office</span>
+        </div>
+
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display"
+          data-design-text-token="display-xl"
+          class="font-display text-display-xl-mobile md:text-display-xl text-light-on-surface dark:text-dark-on-surface text-balance">
+          Привет! я Bilolbek</h1>
+
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body"
+          data-design-text-token="body-lg"
+          class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
+          Проектирую и верстаю чистые, адаптивные веб-интерфейсы с вниманием к типографике, сеткам и плавным
+          микровзаимодействиям. Дополнительно помогаю бизнесу с профессиональным оформлением документов, таблиц и
+          презентаций в Microsoft Office.</p>
+
+        <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+          <a href="#projects" data-component-id="button-primary" data-component-type="button"
+            data-component-variant="primary"
+            class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02] active:scale-[0.98]">
+            <span data-design-text-token="label-lg">Мои проекты</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+          </a>
+
+          <button id="open-cv-modal" data-component-id="button-with-icon" data-component-type="button"
+            data-component-variant="with-icon" type="button"
+            class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-light-surface-container-low/80 dark:bg-dark-surface-container/80 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">Скачать CV</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Abstract 3D Geometric Visual (No personal photo) -->
+      <div data-reveal="right" style="--reveal-delay: 100ms;" class="lg:col-span-5 flex items-center justify-center">
+        <div
+          class="relative w-full max-w-md aspect-square rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden p-gutter-md flex items-center justify-center animate-float-slow">
+          <img
+            src="assets/hero-3d.jpg"
+            alt="Абстрактная монохромная 3D геометрическая композиция" class="w-full h-full object-cover rounded-lg">
+          <!-- Subtle glassmorphic 3D coordinate badge -->
+          <div
+            class="absolute bottom-6 left-6 right-6 rounded-md bg-light-surface-container-lowest/80 dark:bg-dark-surface-container-low/80 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-3 flex items-center justify-between gap-gutter-md">
+            <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="label-sm">Чистый код &amp; структура</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="label-sm">HTML5 · CSS3 · Office</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME SECTION -->
+    <section id="about" class="flex flex-col gap-gutter-xl pt-gutter-md">
+      <div data-reveal
+        class="flex flex-col gap-gutter-sm border-b border-light-outline-variant dark:border-dark-outline-variant pb-gutter-lg">
+        <h2
+          class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface"
+          data-design-text-token="headline-lg">Обо мне</h2>
+        <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty"
+          data-design-text-token="body-lg">
+          Сочетаю системный подход к веб-разработке и точность работы с деловой документацией.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+        <article data-reveal="left"
+          class="lg:col-span-7 flex flex-col justify-between gap-gutter-lg p-gutter-lg md:p-gutter-xl rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+          <div class="flex flex-col gap-gutter-md">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">Архитектура интерфейса и внимание к деталям</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty"
+              data-design-text-token="body-md">
+              Я специализируюсь на современной семантической вёрстке с использованием HTML5 и CSS3. Создаю лёгкие,
+              быстрые и одинаково удобные сайты для десктопов, планшетов и смартфонов, опираясь на Flexbox, CSS Grid и
+              выверенные переходы.
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty"
+              data-design-text-token="body-md">
+              Помимо фронтенд-разработки, я уверенно работаю с пакетом Microsoft Office: привожу сложные документы в
+              Word к единому стандарту, выстраиваю понятные таблицы в Excel и оформляю лаконичные презентации в
+              PowerPoint.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm">
+            <span
+              class="inline-flex items-center px-3 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="label-sm">Семантическая вёрстка</span>
+            <span
+              class="inline-flex items-center px-3 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="label-sm">Адаптивные сетки</span>
+            <span
+              class="inline-flex items-center px-3 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="label-sm">Деловая документация</span>
+          </div>
+        </article>
+
+        <div class="lg:col-span-5 grid grid-cols-1 gap-gutter-lg">
+          <article data-reveal="right" style="--reveal-delay: 80ms;"
+            class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface"
+                data-design-text-token="title-md">Frontend-разработка</span>
+              <span
+                class="material-symbols-outlined text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                aria-hidden="true">code</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">
+              Чистая структура DOM, адаптивность под любые экраны, плавные CSS-анимации и доступная контрастность без
+              лишнего визуального шума.
+            </p>
+          </article>
+
+          <article data-reveal="right" style="--reveal-delay: 150ms;"
+            class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface"
+                data-design-text-token="title-md">Microsoft Office</span>
+              <span
+                class="material-symbols-outlined text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                aria-hidden="true">description</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">
+              Системное оформление отчётов, автоматизированных таблиц, формул и аккуратных презентаций в едином
+              корпоративном стиле.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="flex flex-col gap-gutter-xl pt-gutter-md">
+      <div data-reveal
+        class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg border-b border-light-outline-variant dark:border-dark-outline-variant pb-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <h2
+            class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface"
+            data-design-text-token="headline-lg">Навыки</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose"
+            data-design-text-token="body-md">
+            Ключевые технологии веб-вёрстки и инструменты пакета Microsoft Office, с которыми я работаю ежедневно.
+          </p>
+        </div>
+
+        <!-- Interactive Category Filter -->
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Фильтр навыков">
+          <button type="button" data-skill-filter="all" aria-pressed="true"
+            class="skill-filter-btn px-gutter-md py-2 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">Все направления</span>
+          </button>
+          <button type="button" data-skill-filter="frontend" aria-pressed="false"
+            class="skill-filter-btn px-gutter-md py-2 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:text-light-on-surface dark:hover:text-dark-on-surface">
+            <span data-design-text-token="label-sm">Frontend</span>
+          </button>
+          <button type="button" data-skill-filter="office" aria-pressed="false"
+            class="skill-filter-btn px-gutter-md py-2 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:text-light-on-surface dark:hover:text-dark-on-surface">
+            <span data-design-text-token="label-sm">Microsoft Office</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+        <!-- Frontend Skills (7) -->
+        <article data-skill-category="frontend" data-component-id="card-elevated" data-component-type="card"
+          data-component-variant="elevated"
+          class="skill-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span
+              class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">html</span>
+            </span>
+            <span
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="label-sm">Frontend</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">HTML5</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Семантическая разметка, доступность интерфейсов (ARIA) и чистая структура
+              документа.</p>
+          </div>
+        </article>
+
+        <article data-skill-category="frontend" data-component-id="card-elevated" data-component-type="card"
+          data-component-variant="elevated"
+          class="skill-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span
+              class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">css</span>
+            </span>
+            <span
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="label-sm">Frontend</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">CSS3</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Современная стилизация, CSS-переменные, эффекты glassmorphism и точная
+              типографика.</p>
+          </div>
+        </article>
+
+        <article data-skill-category="frontend" data-component-id="card-elevated" data-component-type="card"
+          data-component-variant="elevated"
+          class="skill-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span
+              class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">devices</span>
+            </span>
+            <span
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="label-sm">Frontend</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">Responsive Web Design</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Безупречная адаптация интерфейсов под мобильные устройства, планшеты и
+              широкие мониторы.</p>
+          </div>
+        </article>
+
+        <article data-skill-category="frontend" data-component-id="card-elevated" data-component-type="card"
+          data-component-variant="elevated"
+          class="skill-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span
+              class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">view_column</span>
+            </span>
+            <span
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="label-sm">Frontend</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">Flexbox</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Гибкое выравнивание навигационных панелей, карточек и адаптивных
+              компонентов.</p>
+          </div>
+        </article>
+
+        <article data-skill-category="frontend" data-component-id="card-elevated" data-component-type="card"
+          data-component-variant="elevated"
+          class="skill-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span
+              class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">grid_view</span>
+            </span>
+            <span
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="label-sm">Frontend</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">CSS Grid</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Построение сложных двумерных сеток, галерей и асимметричных журнальных
+              макетов.</p>
+          </div>
+        </article>
+
+        <article data-skill-category="frontend" data-component-id="card-elevated" data-component-type="card"
+          data-component-variant="elevated"
+          class="skill-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span
+              class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">animation</span>
+            </span>
+            <span
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="label-sm">Frontend</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">Animations</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Ключевые кадры (@keyframes), плавные появления секций и производительные
+              3D-эффекты.</p>
+          </div>
+        </article>
+
+        <article data-skill-category="frontend" data-component-id="card-elevated" data-component-type="card"
+          data-component-variant="elevated"
+          class="skill-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span
+              class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">motion_blur</span>
+            </span>
+            <span
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="label-sm">Frontend</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">Transitions</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Тактильные отклики кнопок и карточек с выверенными кривыми Безье.</p>
+          </div>
+        </article>
+
+        <!-- Microsoft Office Skills (3) -->
+        <article data-skill-category="office" data-component-id="card-elevated" data-component-type="card"
+          data-component-variant="elevated"
+          class="skill-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span
+              class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">article</span>
+            </span>
+            <span
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="label-sm">Microsoft Office</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">Microsoft Word</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Стилизация многостраничных отчётов, оглавления, колонтитулы и единое
+              форматирование.</p>
+          </div>
+        </article>
+
+        <article data-skill-category="office" data-component-id="card-elevated" data-component-type="card"
+          data-component-variant="elevated"
+          class="skill-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span
+              class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">table_chart</span>
+            </span>
+            <span
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="label-sm">Microsoft Office</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">Microsoft Excel</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Структурированные таблицы, формулы расчёта, условное форматирование и
+              наглядные графики.</p>
+          </div>
+        </article>
+
+        <article data-skill-category="office" data-component-id="card-elevated" data-component-type="card"
+          data-component-variant="elevated"
+          class="skill-card flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span
+              class="inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">slideshow</span>
+            </span>
+            <span
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="label-sm">Microsoft Office</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">Microsoft PowerPoint</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Минималистичные бизнес-презентации, аккуратная сетка слайдов и визуальная
+              иерархия.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="flex flex-col gap-gutter-xl pt-gutter-md">
+      <div data-reveal
+        class="flex flex-col gap-gutter-sm border-b border-light-outline-variant dark:border-dark-outline-variant pb-gutter-lg">
+        <h2
+          class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface"
+          data-design-text-token="headline-lg">Мои проекты</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose"
+          data-design-text-token="body-md">
+          Примеры работ по веб-вёрстке и оформлению деловых материалов. Контент подготовлен как демонстрационный шаблон
+          для быстрой замены.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+        <!-- Project 1 -->
+        <article data-reveal="scale" style="--reveal-delay: 0ms;" data-component-id="card-action" data-component-type="card" data-component-variant="action"
+          class="tilt-card flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-card-tilt ease-card-tilt hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex flex-col gap-gutter-md">
+            <div
+              class="overflow-hidden rounded-md border border-light-outline-variant dark:border-dark-outline-variant aspect-video bg-light-surface-container dark:bg-dark-surface-container">
+              <img
+                src="assets/project-studio-landing.jpg"
+                alt="Превью проекта: Архитектурный лендинг студии"
+                class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter hover:scale-[1.03]">
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              <span
+                class="px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">HTML5</span>
+              <span
+                class="px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">CSS3</span>
+              <span
+                class="px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">CSS Grid</span>
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+                data-design-text-token="title-lg">Монохромный лендинг дизайн-студии</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty"
+                data-design-text-token="body-md">Одностраничный сайт с крупной типографикой, асимметричной сеткой и
+                плавными переходами при прокрутке.</p>
+            </header>
+          </div>
+          <footer>
+            <button type="button" data-project-title="Монохромный лендинг дизайн-студии"
+              data-project-desc="Демонстрационный проект адаптивного лендинга: семантическая структура HTML5, кастомные CSS-переменные и плавная система анимаций без сторонних библиотек."
+              data-project-tags="HTML5 · CSS3 · CSS Grid · Transitions"
+              class="open-project-btn inline-flex items-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02]">
+              <span data-design-text-token="label-lg">Посмотреть проект</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Project 2 -->
+        <article data-reveal="scale" style="--reveal-delay: 80ms;" data-component-id="card-action" data-component-type="card" data-component-variant="action"
+          class="tilt-card flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-card-tilt ease-card-tilt hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex flex-col gap-gutter-md">
+            <div
+              class="overflow-hidden rounded-md border border-light-outline-variant dark:border-dark-outline-variant aspect-video bg-light-surface-container dark:bg-dark-surface-container">
+              <img
+                src="assets/project-responsive-showcase.jpg"
+                alt="Превью проекта: Адаптивный каталог интерфейсов"
+                class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter hover:scale-[1.03]">
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              <span
+                class="px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">Responsive</span>
+              <span
+                class="px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">Flexbox</span>
+              <span
+                class="px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">HTML5</span>
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+                data-design-text-token="title-lg">Адаптивная витрина цифровых продуктов</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty"
+                data-design-text-token="body-md">Многоэкранная вёрстка с перестроением карточек от мобильного формата к
+                широкоформатному десктопу.</p>
+            </header>
+          </div>
+          <footer>
+            <button type="button" data-project-title="Адаптивная витрина цифровых продуктов"
+              data-project-desc="Кросс-девайсный макет каталога на базе Flexbox и CSS Grid. Особое внимание уделено читаемости карточек на экранах 390px и 1440px."
+              data-project-tags="Responsive Web Design · Flexbox · CSS Grid"
+              class="open-project-btn inline-flex items-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02]">
+              <span data-design-text-token="label-lg">Посмотреть проект</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Project 3 -->
+        <article data-reveal="scale" style="--reveal-delay: 0ms;" data-component-id="card-action" data-component-type="card" data-component-variant="action"
+          class="tilt-card flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-card-tilt ease-card-tilt hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex flex-col gap-gutter-md">
+            <div
+              class="overflow-hidden rounded-md border border-light-outline-variant dark:border-dark-outline-variant aspect-video bg-light-surface-container dark:bg-dark-surface-container">
+              <img
+                src="assets/project-office-suite.jpg"
+                alt="Превью проекта: Корпоративный пакет документов Microsoft Office"
+                class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter hover:scale-[1.03]">
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              <span
+                class="px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">Word</span>
+              <span
+                class="px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">Excel</span>
+              <span
+                class="px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">PowerPoint</span>
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+                data-design-text-token="title-lg">Система отчётности и презентаций</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty"
+                data-design-text-token="body-md">Комплект шаблонов деловых документов в Word, расчётной модели в Excel и
+                презентации для руководства.</p>
+            </header>
+          </div>
+          <footer>
+            <button type="button" data-project-title="Система отчётности и презентаций"
+              data-project-desc="Унифицированный набор деловой документации: отчёт на 40 страниц в Microsoft Word, таблица аналитики в Excel и минималистичная презентация в PowerPoint."
+              data-project-tags="Microsoft Word · Microsoft Excel · Microsoft PowerPoint"
+              class="open-project-btn inline-flex items-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02]">
+              <span data-design-text-token="label-lg">Посмотреть проект</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Project 4 -->
+        <article data-reveal="scale" style="--reveal-delay: 80ms;" data-component-id="card-action" data-component-type="card" data-component-variant="action"
+          class="tilt-card flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-card-tilt ease-card-tilt hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex flex-col gap-gutter-md">
+            <div
+              class="overflow-hidden rounded-md border border-light-outline-variant dark:border-dark-outline-variant aspect-video bg-light-surface-container dark:bg-dark-surface-container">
+              <img
+                src="assets/project-css-animations.jpg"
+                alt="Превью проекта: Интерактивная веб-презентация"
+                class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter hover:scale-[1.03]">
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              <span
+                class="px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">Animations</span>
+              <span
+                class="px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">Transitions</span>
+              <span
+                class="px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">CSS3</span>
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+                data-design-text-token="title-lg">Интерактивный промо-сайт с CSS-анимациями</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty"
+                data-design-text-token="body-md">Экспериментальный одностраничник с кинетической типографикой, плавными
+                состояниями наведения и высокой производительностью.</p>
+            </header>
+          </div>
+          <footer>
+            <button type="button" data-project-title="Интерактивный промо-сайт с CSS-анимациями"
+              data-project-desc="Промо-страница, построенная на чистых CSS-переходах и трансформациях с поддержкой prefers-reduced-motion и плавной навигацией."
+              data-project-tags="HTML5 · CSS3 · Animations · Transitions"
+              class="open-project-btn inline-flex items-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02]">
+              <span data-design-text-token="label-lg">Посмотреть проект</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+            </button>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="flex flex-col gap-gutter-xl pt-gutter-md">
+      <div data-reveal
+        class="flex flex-col gap-gutter-sm border-b border-light-outline-variant dark:border-dark-outline-variant pb-gutter-lg">
+        <h2
+          class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface"
+          data-design-text-token="headline-lg">Мои услуги</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose"
+          data-design-text-token="body-md">
+          Полный спектр задач — от семантической веб-вёрстки до профессионального оформления деловых материалов.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+        <article
+          class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-md text-light-on-surface dark:text-dark-on-surface"
+              aria-hidden="true">code_blocks</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="label-sm">Веб-разработка</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">Разработка сайтов на HTML и CSS</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Чистая, валидная вёрстка по макету с соблюдением типографики, отступов и
+              высокой скорости загрузки.</p>
+          </div>
+        </article>
+
+        <article
+          class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-md text-light-on-surface dark:text-dark-on-surface"
+              aria-hidden="true">responsive_layout</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="label-sm">Веб-разработка</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">Создание адаптивных сайтов</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Корректное отображение страниц на смартфонах, планшетах и десктопах с
+              использованием Grid и Flexbox.</p>
+          </div>
+        </article>
+
+        <article
+          class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-md text-light-on-surface dark:text-dark-on-surface"
+              aria-hidden="true">web</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="label-sm">Веб-разработка</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">Разработка лендингов</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Современные одностраничные сайты с акцентом на структуру, понятные
+              призывы к действию и анимации.</p>
+          </div>
+        </article>
+
+        <article
+          class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-md text-light-on-surface dark:text-dark-on-surface"
+              aria-hidden="true">description</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="label-sm">Microsoft Office</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">Оформление документов в Microsoft Word</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Приведение отчётов, коммерческих предложений и регламентов к аккуратному
+              стандарту со стилями и оглавлением.</p>
+          </div>
+        </article>
+
+        <article
+          class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-md text-light-on-surface dark:text-dark-on-surface"
+              aria-hidden="true">grid_on</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="label-sm">Microsoft Office</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">Создание таблиц в Microsoft Excel</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Организация данных, настройка формул, сводных таблиц и визуально понятных
+              графиков.</p>
+          </div>
+        </article>
+
+        <article
+          class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-md text-light-on-surface dark:text-dark-on-surface"
+              aria-hidden="true">co_present</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="label-sm">Microsoft Office</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">Дизайн презентаций в PowerPoint</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Лаконичные слайды для выступлений, питчей и отчётов с чистой сеткой и
+              инфографикой.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SOCIAL CONTACT SECTION (NO CONTACT FORMS) -->
+    <section id="contact" class="flex flex-col gap-gutter-xl pt-gutter-md">
+      <div data-reveal
+        class="flex flex-col gap-gutter-sm border-b border-light-outline-variant dark:border-dark-outline-variant pb-gutter-lg">
+        <h2
+          class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface"
+          data-design-text-token="headline-lg">Связаться со мной</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose"
+          data-design-text-token="body-md">
+          Выберите удобную платформу для связи, просмотра кода или обсуждения задач.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Telegram -->
+        <a href="https://t.me/RipFF67" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive"
+          data-component-type="card" data-component-variant="interactive"
+          class="group flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span
+              class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z">
+                </path>
+              </svg>
+            </span>
+            <span
+              class="material-symbols-outlined text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              aria-hidden="true">arrow_outward</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">Telegram <span
+                class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">@RipFF67</span></h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Быстрые ответы по проектам, вёрстке и задачам в Office.</p>
+          </div>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://instagram.com/username" target="_blank" rel="noopener noreferrer"
+          data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive"
+          class="group flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span
+              class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z">
+                </path>
+              </svg>
+            </span>
+            <span
+              class="material-symbols-outlined text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              aria-hidden="true">arrow_outward</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">Instagram</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Визуальные концепты, процесс работы и заметки о дизайне.</p>
+          </div>
+        </a>
+
+        <!-- GitHub -->
+        <a href="https://github.com/username" target="_blank" rel="noopener noreferrer"
+          data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive"
+          class="group flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span
+              class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z">
+                </path>
+              </svg>
+            </span>
+            <span
+              class="material-symbols-outlined text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              aria-hidden="true">arrow_outward</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">GitHub</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Исходный код макетов, CSS-эксперименты и открытые репозитории.</p>
+          </div>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://linkedin.com/in/username" target="_blank" rel="noopener noreferrer"
+          data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive"
+          class="group flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span
+              class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z">
+                </path>
+              </svg>
+            </span>
+            <span
+              class="material-symbols-outlined text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              aria-hidden="true">arrow_outward</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">LinkedIn</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Профессиональный профиль, опыт и деловые контакты.</p>
+          </div>
+        </a>
+
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/@Riperd-g3h" target="_blank" rel="noopener noreferrer"
+          data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive"
+          class="group flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span
+              class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z">
+                </path>
+              </svg>
+            </span>
+            <span
+              class="material-symbols-outlined text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              aria-hidden="true">arrow_outward</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">YouTube · Riperd <span
+                class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">@Riperd-g3h</span></h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">Разборы HTML/CSS вёрстки, советы по Office и видео на канале Riperd.</p>
+          </div>
+        </a>
+
+        <!-- Email -->
+        <a href="mailto:riperd52@gmail.com" data-component-id="card-interactive" data-component-type="card"
+          data-component-variant="interactive"
+          class="group flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <span
+              class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z">
+                </path>
+              </svg>
+            </span>
+            <span
+              class="material-symbols-outlined text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-state-change ease-state-change group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              aria-hidden="true">arrow_outward</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+              data-design-text-token="title-lg">Email</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"
+              data-design-text-token="body-md">riperd52@gmail.com — для официальных запросов.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MINIMAL FOOTER -->
+  <footer
+    class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-lowest">
+    <div
+      class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+      <p class="font-body text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-center md:text-left"
+        data-design-text-token="label-lg">
+        © 2026 HTML &amp; CSS Developer. Все права защищены.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-gutter-md">
+        <a href="https://t.me/RipFF67" target="_blank" rel="noopener noreferrer"
+          class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+          data-design-text-token="label-sm">Telegram</a>
+        <a href="https://github.com/username" target="_blank" rel="noopener noreferrer"
+          class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+          data-design-text-token="label-sm">GitHub</a>
+        <a href="https://linkedin.com/in/username" target="_blank" rel="noopener noreferrer"
+          class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+          data-design-text-token="label-sm">LinkedIn</a>
+        <a href="mailto:riperd52@gmail.com"
+          class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+          data-design-text-token="label-sm">Email</a>
+      </div>
+
+      <button id="back-to-top" type="button"
+        class="inline-flex items-center gap-gutter-sm px-gutter-md py-2 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+        <span data-design-text-token="label-sm">Наверх</span>
+        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_upward</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Interactive CV Preview Modal -->
+  <div id="cv-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cv-modal-title"
+    class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-dark-background/80 backdrop-blur-md">
+    <div
+      class="modal-panel w-full max-w-xl rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+      <div
+        class="flex items-start justify-between gap-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant pb-gutter-md">
+        <div>
+          <h3 id="cv-modal-title" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface"
+            data-design-text-token="headline-md">Резюме (CV)</h3>
+          <p class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+            data-design-text-token="label-sm">HTML &amp; CSS Frontend Developer · Microsoft Office</p>
+        </div>
+        <button id="close-cv-modal" type="button" aria-label="Закрыть окно резюме"
+          class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div
+        class="flex flex-col gap-gutter-md font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <p data-design-text-token="body-md"><strong class="text-light-on-surface dark:text-dark-on-surface">Ключевые
+            компетенции:</strong> HTML5, CSS3, Responsive Web Design, Flexbox, CSS Grid, CSS Animations &amp;
+          Transitions.</p>
+        <p data-design-text-token="body-md"><strong class="text-light-on-surface dark:text-dark-on-surface">Пакет
+            Microsoft Office:</strong> оформление и структурирование документов в Word, расчёты и таблицы в Excel,
+          дизайн презентаций в PowerPoint.</p>
+        <p data-design-text-token="body-md"><strong class="text-light-on-surface dark:text-dark-on-surface">Формат
+            сотрудничества:</strong> разработка лендингов, адаптивная вёрстка и подготовка деловой документации.</p>
+      </div>
+      <div class="flex justify-end">
+        <button id="confirm-cv-close" type="button"
+          class="px-gutter-lg py-2.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg">
+          <span data-design-text-token="label-lg">Закрыть</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Project Detail Modal -->
+  <div id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="project-modal-title"
+    class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-dark-background/80 backdrop-blur-md">
+    <div
+      class="modal-panel w-full max-w-xl rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+      <div
+        class="flex items-start justify-between gap-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant pb-gutter-md">
+        <h3 id="project-modal-title"
+          class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface"
+          data-design-text-token="headline-md">Проект</h3>
+        <button id="close-project-modal" type="button" aria-label="Закрыть окно проекта"
+          class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-gutter-md">
+        <p id="project-modal-tags"
+          class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+          data-design-text-token="label-sm"></p>
+        <p id="project-modal-desc"
+          class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty"
+          data-design-text-token="body-md"></p>
+      </div>
+      <div class="flex justify-end">
+        <button id="confirm-project-close" type="button"
+          class="px-gutter-lg py-2.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg">
+          <span data-design-text-token="label-lg">Понятно</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sponsor Spotlight Modal (Free Fire + Mobile Legends) -->
+  <div id="sponsor-modal" hidden role="dialog" aria-modal="true" aria-labelledby="sponsor-modal-title"
+    class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-dark-background/85 backdrop-blur-md">
+    <div
+      class="modal-panel w-full max-w-4xl rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+      <div
+        class="flex items-start justify-between gap-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant pb-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span
+            class="inline-flex items-center self-start gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+            data-design-text-token="label-sm">Спонсорская интеграция</span>
+          <h3 id="sponsor-modal-title"
+            class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface"
+            data-design-text-token="headline-md">Рекомендуемые игры</h3>
+        </div>
+        <button id="close-sponsor-modal" type="button" aria-label="Закрыть окно спонсора"
+          class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+        <!-- Garena Free Fire Card -->
+        <article
+          class="flex flex-col justify-between gap-gutter-md p-gutter-md rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+          <div class="flex flex-col gap-gutter-md">
+            <div
+              class="overflow-hidden rounded-md border border-light-outline-variant dark:border-dark-outline-variant aspect-video bg-light-surface-container dark:bg-dark-surface-container">
+              <img
+                src="assets/sponsor-free-fire.jpg"
+                alt="Garena Free Fire — тактическая королевская битва" class="w-full h-full object-cover">
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              <span
+                class="px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">Королевская битва</span>
+              <span
+                class="px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">Бесплатно</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h4 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+                data-design-text-token="title-lg">Garena Free Fire</h4>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty"
+                data-design-text-token="body-md">
+                Динамичные 10-минутные матчи на 50 игроков, командная тактика и плавный геймплей на любом смартфоне.
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <a href="https://play.google.com/store/apps/details?id=com.dts.freefireth" target="_blank"
+              rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button"
+              data-component-variant="with-icon"
+              class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02] active:scale-[0.98]">
+              <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M3 20.5v-17c0-.59.34-1.11.84-1.35L13.69 12l-9.85 9.85c-.5-.24-.84-.76-.84-1.35zm13.81-5.38L6.05 21.34l8.49-8.49 2.27 2.27zm3.35-4.31c.34.27.59.69.59 1.19s-.22.9-.57 1.18l-2.29 1.32-2.5-2.5 2.5-2.5 2.27 1.31zM6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z">
+                </path>
+              </svg>
+              <span data-design-text-token="label-lg">Google Play</span>
+            </a>
+            <a href="https://ffsupportcis.garena.com/hc/ru" target="_blank" rel="noopener noreferrer"
+              data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary"
+              class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">support_agent</span>
+              <span data-design-text-token="label-lg">Поддержка</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Mobile Legends: Bang Bang Card -->
+        <article
+          class="flex flex-col justify-between gap-gutter-md p-gutter-md rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+          <div class="flex flex-col gap-gutter-md">
+            <div
+              class="overflow-hidden rounded-md border border-light-outline-variant dark:border-dark-outline-variant aspect-video bg-light-surface-container dark:bg-dark-surface-container">
+              <img
+                src="assets/sponsor-mobile-legends.jpg"
+                alt="Mobile Legends: Bang Bang — командная арена MOBA 5 на 5" class="w-full h-full object-cover">
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              <span
+                class="px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">MOBA · 5 на 5</span>
+              <span
+                class="px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"
+                data-design-text-token="label-sm">Бесплатно</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h4 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface"
+                data-design-text-token="title-lg">Mobile Legends: Bang Bang</h4>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty"
+                data-design-text-token="body-md">
+                Командные сражения 5 на 5 на классической арене: выбор героев, стратегия линий и быстрый подбор матчей.
+              </p>
+            </div>
+          </div>
+          <a href="https://play.google.com/store/apps/details?id=com.mobile.legends" target="_blank"
+            rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button"
+            data-component-variant="with-icon"
+            class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02] active:scale-[0.98]">
+            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M3 20.5v-17c0-.59.34-1.11.84-1.35L13.69 12l-9.85 9.85c-.5-.24-.84-.76-.84-1.35zm13.81-5.38L6.05 21.34l8.49-8.49 2.27 2.27zm3.35-4.31c.34.27.59.69.59 1.19s-.22.9-.57 1.18l-2.29 1.32-2.5-2.5 2.5-2.5 2.27 1.31zM6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z">
+              </path>
+            </svg>
+            <span data-design-text-token="label-lg">Установить в Google Play</span>
+          </a>
+        </article>
+      </div>
+
+      <div class="flex justify-end pt-gutter-xs">
+        <button id="cancel-sponsor-modal" type="button"
+          class="px-gutter-lg py-2.5 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <span data-design-text-token="label-lg">Закрыть</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const htmlEl = document.documentElement;
+      const themeToggleBtn = document.getElementById('theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+
+      function applyTheme(isDark) {
+        if (isDark) {
+          htmlEl.classList.add('dark');
+          themeIcon.textContent = 'light_mode';
+        } else {
+          htmlEl.classList.remove('dark');
+          themeIcon.textContent = 'dark_mode';
+        }
+      }
+
+      try {
+        const savedTheme = localStorage.getItem('portfolio-theme');
+        if (savedTheme === 'light') {
+          applyTheme(false);
+        } else {
+          applyTheme(true);
+        }
+      } catch (e) {
+        applyTheme(true);
+      }
+
+      themeToggleBtn.addEventListener('click', function () {
+        const nextIsDark = !htmlEl.classList.contains('dark');
+        applyTheme(nextIsDark);
+        try {
+          localStorage.setItem('portfolio-theme', nextIsDark ? 'dark' : 'light');
+        } catch (e) { }
+      });
+
+      // Mobile Navigation Drawer (smooth bidirectional open/close)
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+      const mobileIcon = document.getElementById('mobile-menu-icon');
+      const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function openMobileDrawer() {
+        mobileDrawer.removeAttribute('hidden');
+        mobileToggle.setAttribute('aria-expanded', 'true');
+        mobileIcon.textContent = 'close';
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            mobileDrawer.classList.add('is-open');
+          });
+        });
+      }
+
+      function closeMobileDrawer() {
+        mobileDrawer.classList.remove('is-open');
+        mobileToggle.setAttribute('aria-expanded', 'false');
+        mobileIcon.textContent = 'menu';
+        setTimeout(function () {
+          if (!mobileDrawer.classList.contains('is-open')) {
+            mobileDrawer.setAttribute('hidden', '');
+          }
+        }, prefersReducedMotion ? 0 : 240);
+      }
+
+      mobileToggle.addEventListener('click', function () {
+        if (mobileDrawer.hasAttribute('hidden') || !mobileDrawer.classList.contains('is-open')) {
+          openMobileDrawer();
+        } else {
+          closeMobileDrawer();
+        }
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+        link.addEventListener('click', closeMobileDrawer);
+      });
+
+      // Header Scroll Elevation
+      const mainNav = document.getElementById('main-nav');
+      function updateHeaderScroll() {
+        if (!mainNav) return;
+        mainNav.classList.toggle('is-scrolled', window.scrollY > 16);
+      }
+      window.addEventListener('scroll', updateHeaderScroll, { passive: true });
+      updateHeaderScroll();
+
+      // Skill Filter (with smooth re-entrance animation)
+      const filterBtns = document.querySelectorAll('.skill-filter-btn');
+      const skillCards = document.querySelectorAll('.skill-card');
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const target = btn.getAttribute('data-skill-filter');
+          filterBtns.forEach(function (b) {
+            const active = b === btn;
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+            if (active) {
+              b.className = 'skill-filter-btn px-gutter-md py-2 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change';
+            } else {
+              b.className = 'skill-filter-btn px-gutter-md py-2 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:text-light-on-surface dark:hover:text-dark-on-surface';
+            }
+          });
+
+          let visibleIdx = 0;
+          skillCards.forEach(function (card) {
+            const cat = card.getAttribute('data-skill-category');
+            if (target === 'all' || cat === target) {
+              card.removeAttribute('hidden');
+              if (!prefersReducedMotion) {
+                card.style.setProperty('--reveal-delay', (visibleIdx % 3) * 55 + 'ms');
+                card.setAttribute('data-reveal-dir', 'down');
+                card.classList.remove('is-revealed');
+                void card.offsetWidth;
+                card.classList.add('is-revealed');
+              } else {
+                card.classList.add('is-revealed');
+              }
+              visibleIdx++;
+            } else {
+              card.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      // Subtle 3D Tilt on Project Cards
+      if (!prefersReducedMotion) {
+        document.querySelectorAll('.tilt-card').forEach(function (card) {
+          card.addEventListener('mousemove', function (e) {
+            const rect = card.getBoundingClientRect();
+            const x = (e.clientX - rect.left) / rect.width - 0.5;
+            const y = (e.clientY - rect.top) / rect.height - 0.5;
+            card.style.transform = 'perspective(1000px) rotateX(' + (-y * 5).toFixed(2) + 'deg) rotateY(' + (x * 5).toFixed(2) + 'deg)';
+          });
+          card.addEventListener('mouseleave', function () {
+            card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg)';
+          });
+        });
+      }
+
+      // Auto-tag cards & footer for bidirectional staggered scroll reveal
+      function tagRevealGroup(selector, columns) {
+        document.querySelectorAll(selector).forEach(function (el, idx) {
+          if (!el.hasAttribute('data-reveal')) {
+            el.setAttribute('data-reveal', '');
+          }
+          el.style.setProperty('--reveal-delay', (idx % columns) * 65 + 'ms');
+        });
+      }
+      tagRevealGroup('#skills .skill-card', 3);
+      tagRevealGroup('#services article', 3);
+      tagRevealGroup('#contact a[data-component-type="card"]', 3);
+      const footerInner = document.querySelector('footer > div');
+      if (footerInner) {
+        footerInner.setAttribute('data-reveal', '');
+      }
+
+      // Bidirectional Scroll Reveal Observer (animates smoothly both down and up)
+      const revealEls = document.querySelectorAll('[data-reveal]');
+      if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+        revealEls.forEach(function (el) {
+          const rect = el.getBoundingClientRect();
+          if (rect.bottom < 0) {
+            el.setAttribute('data-reveal-dir', 'up');
+          } else {
+            el.setAttribute('data-reveal-dir', 'down');
+          }
+        });
+
+        const revealObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            const el = entry.target;
+            if (entry.isIntersecting) {
+              el.classList.add('is-revealed');
+            } else {
+              el.classList.remove('is-revealed');
+              if (entry.boundingClientRect.top < 0) {
+                el.setAttribute('data-reveal-dir', 'up');
+              } else {
+                el.setAttribute('data-reveal-dir', 'down');
+              }
+            }
+          });
+        }, { threshold: 0.06 });
+
+        revealEls.forEach(function (el) {
+          revealObserver.observe(el);
+        });
+      } else {
+        revealEls.forEach(function (el) {
+          el.classList.add('is-revealed');
+        });
+      }
+
+      // Back to Top
+      document.getElementById('back-to-top').addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+      });
+
+      // Unified Bidirectional Modal Helpers
+      function openModal(modal) {
+        modal.removeAttribute('hidden');
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            modal.classList.add('is-open');
+          });
+        });
+      }
+
+      function closeModal(modal) {
+        modal.classList.remove('is-open');
+        setTimeout(function () {
+          if (!modal.classList.contains('is-open')) {
+            modal.setAttribute('hidden', '');
+          }
+        }, prefersReducedMotion ? 0 : 280);
+      }
+
+      // CV Modal
+      const cvModal = document.getElementById('cv-modal');
+      document.getElementById('open-cv-modal').addEventListener('click', function () { openModal(cvModal); });
+      document.getElementById('close-cv-modal').addEventListener('click', function () { closeModal(cvModal); });
+      document.getElementById('confirm-cv-close').addEventListener('click', function () { closeModal(cvModal); });
+      cvModal.addEventListener('click', function (e) {
+        if (e.target === cvModal) closeModal(cvModal);
+      });
+
+      // Project Modal
+      const projectModal = document.getElementById('project-modal');
+      const projectModalTitle = document.getElementById('project-modal-title');
+      const projectModalTags = document.getElementById('project-modal-tags');
+      const projectModalDesc = document.getElementById('project-modal-desc');
+
+      document.querySelectorAll('.open-project-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          projectModalTitle.textContent = btn.getAttribute('data-project-title') || 'Проект';
+          projectModalTags.textContent = btn.getAttribute('data-project-tags') || '';
+          projectModalDesc.textContent = btn.getAttribute('data-project-desc') || '';
+          openModal(projectModal);
+        });
+      });
+      document.getElementById('close-project-modal').addEventListener('click', function () { closeModal(projectModal); });
+      document.getElementById('confirm-project-close').addEventListener('click', function () { closeModal(projectModal); });
+      projectModal.addEventListener('click', function (e) {
+        if (e.target === projectModal) closeModal(projectModal);
+      });
+
+      // Free Fire Sponsor Modal (smooth bidirectional entrance/exit)
+      const sponsorModal = document.getElementById('sponsor-modal');
+      document.getElementById('open-sponsor-modal').addEventListener('click', function () { openModal(sponsorModal); });
+      document.getElementById('close-sponsor-modal').addEventListener('click', function () { closeModal(sponsorModal); });
+      document.getElementById('cancel-sponsor-modal').addEventListener('click', function () { closeModal(sponsorModal); });
+      sponsorModal.addEventListener('click', function (e) {
+        if (e.target === sponsorModal) closeModal(sponsorModal);
+      });
+
+      // Escape key closes open modals or drawer
+      document.addEventListener('keydown', function (e) {
+        if (e.key !== 'Escape') return;
+        [cvModal, projectModal, sponsorModal].forEach(function (m) {
+          if (!m.hasAttribute('hidden')) closeModal(m);
+        });
+        if (!mobileDrawer.hasAttribute('hidden')) closeMobileDrawer();
+      });
+    })();
+  </script>
+
+
+</body>
+
+</html>
